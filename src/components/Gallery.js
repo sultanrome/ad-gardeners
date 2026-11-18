@@ -3,7 +3,7 @@ import './Gallery.css';
 const photos = [
   { src: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1000&q=80', tag: 'Full Transformation', big: true },
   { src: 'https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600&q=80', tag: 'Lawn Care' },
-  { src: 'https://images.unsplash.com/photo-1585320806297-9794b3e4aaae?w=600&q=80', tag: 'Garden Clearance' },
+  { src: 'https://images.unsplash.com/photo-1534710961216-75c88202f43e?w=600&q=80', tag: 'Garden Clearance' },
   { src: 'https://images.unsplash.com/photo-1599598425947-5202edd56bdb?w=600&q=80', tag: 'Hedge Trimming' },
   { src: 'https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?w=600&q=80', tag: 'Tree Work' },
 ];
