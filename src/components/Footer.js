@@ -1,6 +1,18 @@
 import './Footer.css';
+import content, { telHref } from '../content';
+
+const companyLinks = [
+  ['About Us', '#why'],
+  ['Reviews', '#reviews'],
+  ['Areas Covered', '#areas'],
+  ['FAQ', '#faq'],
+  ['Get a Quote', '#quote'],
+];
 
 export default function Footer() {
+  const { phone, email, hours, location, facebook, instagram } = content.business;
+  const { about, serviceLinks, copyright } = content.footer;
+
   return (
     <footer id="contact">
       <div className="footer-grid">
@@ -9,18 +21,18 @@ export default function Footer() {
             <div className="footer-logo-icon">🌿</div>
             <span>AD <span className="gold">Gardeners</span></span>
           </div>
-          <p>Slough's trusted professional gardening service. Transforming outdoor spaces across all SL postcodes since 2016.</p>
+          <p>{about}</p>
           <div className="footer-socials">
-            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" className="social-btn" aria-label="Facebook">📘</a>
-            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" className="social-btn" aria-label="Instagram">📸</a>
+            <a href={facebook} target="_blank" rel="noopener noreferrer" className="social-btn" aria-label="Facebook">📘</a>
+            <a href={instagram} target="_blank" rel="noopener noreferrer" className="social-btn" aria-label="Instagram">📸</a>
           </div>
         </div>
 
         <div className="footer-col">
           <h5>Services</h5>
           <ul>
-            {['Lawn Mowing','Garden Clearance','Hedge Trimming','Landscaping','Tree Pruning','Pressure Washing'].map(s => (
-              <li key={s}><a href="#services">{s}</a></li>
+            {serviceLinks.map((s, i) => (
+              <li key={i}><a href="#services">{s}</a></li>
             ))}
           </ul>
         </div>
@@ -28,7 +40,7 @@ export default function Footer() {
         <div className="footer-col">
           <h5>Company</h5>
           <ul>
-            {[['About Us','#why'],['Our Team','#team'],['Reviews','#reviews'],['Areas Covered','#areas'],['FAQ','#faq'],['Get a Quote','#quote']].map(([label, href]) => (
+            {companyLinks.map(([label, href]) => (
               <li key={label}><a href={href}>{label}</a></li>
             ))}
           </ul>
@@ -38,19 +50,19 @@ export default function Footer() {
           <h5>Contact Us</h5>
           <div className="footer-contact-item">
             <span>📞</span>
-            <a href="tel:07417486966">07417 486966</a>
+            <a href={telHref(phone)}>{phone}</a>
           </div>
           <div className="footer-contact-item">
             <span>✉️</span>
-            <a href="mailto:adgardeners@gmail.com">adgardeners@gmail.com</a>
+            <a href={`mailto:${email}`}>{email}</a>
           </div>
-          <div className="footer-contact-item"><span>📍</span><span>Slough, Berkshire · All SL Postcodes</span></div>
-          <div className="footer-contact-item"><span>🕐</span><span>Mon–Sun: 7am – 7pm</span></div>
+          <div className="footer-contact-item"><span>📍</span><span>{location}</span></div>
+          <div className="footer-contact-item"><span>🕐</span><span>{hours}</span></div>
         </div>
       </div>
 
       <div className="footer-bottom">
-        <p>© 2026 AD Gardeners Slough. All rights reserved.</p>
+        <p>{copyright}</p>
         <div className="footer-bottom-links">
           <a href="#top">Privacy Policy</a>
           <a href="#top">Terms of Service</a>

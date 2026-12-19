@@ -1,0 +1,127 @@
+{
+  "business": {
+    "phone": "07417 486966",
+    "email": "adgardeners@gmail.com",
+    "hours": "Mon–Sun: 7am – 7pm",
+    "location": "Slough, Berkshire · All SL Postcodes",
+    "facebook": "https://www.facebook.com",
+    "instagram": "https://www.instagram.com"
+  },
+  "hero": {
+    "badge": "✦ Slough's Most Trusted Gardeners",
+    "titleStart": "Transform Your Garden into a",
+    "titleHighlight": "Living Masterpiece",
+    "description": "Professional, vetted, and fully insured gardeners serving all SL postcodes. From weekly maintenance to complete garden transformations — we bring your outdoor vision to life.",
+    "stats": [
+      { "num": "500+", "label": "Happy Clients" },
+      { "num": "4.9★", "label": "Average Rating" },
+      { "num": "8yrs", "label": "Experience" }
+    ],
+    "quoteButton": "📋 Get Free Quote",
+    "formTitle": "Get Your Free Quote",
+    "formSubtitle": "Response within 2 hours — no obligation",
+    "formNote": "🔒 No spam. No obligation. 100% free."
+  },
+  "trustBar": [
+    { "icon": "✅", "label": "Fully Insured" },
+    { "icon": "🔍", "label": "Background Checked" },
+    { "icon": "📅", "label": "7 Days a Week" },
+    { "icon": "💷", "label": "Transparent Pricing" },
+    { "icon": "🏆", "label": "Satisfaction Guaranteed" }
+  ],
+  "services": {
+    "label": "What We Do",
+    "title": "Every Garden Service You'll Ever Need",
+    "subtitle": "From a quick mow to a complete outdoor transformation — our expert gardeners handle it all across Slough.",
+    "items": [
+      { "icon": "🌿", "name": "Lawn Mowing & Maintenance", "price": "From £35", "img": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600&q=80", "desc": "Regular cuts, edging, and lawn treatments to keep your grass lush, green, and perfectly manicured all year round." },
+      { "icon": "🧹", "name": "Garden Clearance", "price": "From £80", "img": "https://images.unsplash.com/photo-1534710961216-75c88202f43e?w=600&q=80", "desc": "Full clearance of overgrown or neglected gardens. We remove all debris, brambles, and waste — leaving you a clean slate." },
+      { "icon": "✂️", "name": "Hedge & Shrub Trimming", "price": "From £45", "img": "https://images.unsplash.com/photo-1599598425947-5202edd56bdb?w=600&q=80", "desc": "Precision shaping of hedges, shrubs, and bushes. We maintain natural form while achieving clean, defined lines." },
+      { "icon": "🏡", "name": "Landscaping & Garden Design", "price": "From £250", "img": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80", "desc": "Transform your outdoor space entirely. Our designers create stunning, functional gardens tailored to your lifestyle and budget." },
+      { "icon": "🌳", "name": "Tree Pruning & Trimming", "price": "From £95", "img": "https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?w=600&q=80", "desc": "Safe, professional tree care including crown thinning, reduction, and dead wood removal to keep your trees healthy." },
+      { "icon": "🌸", "name": "Planting & Flowerbeds", "price": "From £55", "img": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600&q=80", "desc": "Seasonal planting, bulb planting, and flowerbed creation and restoration. We bring colour and life to your garden." },
+      { "icon": "💧", "name": "Pressure Washing", "price": "From £65", "img": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80", "desc": "Deep clean driveways, patios, decking, and garden paths. Blast away years of grime, moss, and algae in hours." },
+      { "icon": "♻️", "name": "Green Waste Removal", "price": "From £40", "img": "https://images.unsplash.com/photo-1563514227147-6d2ff665a6a0?w=600&q=80", "desc": "We collect and responsibly dispose of all garden waste — grass clippings, branches, leaves, and soil." },
+      { "icon": "🌱", "name": "Lawn Aeration & Scarification", "price": "From £70", "img": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600&q=80", "desc": "Revitalise compacted, patchy, or tired lawns with professional scarification, aeration, and overseeding treatments." }
+    ]
+  },
+  "how": {
+    "label": "Simple Process",
+    "title": "Booked, Done, and Beautiful",
+    "subtitle": "Getting a professional gardener has never been simpler. Three steps and we're on our way.",
+    "steps": [
+      { "title": "Request Your Quote", "body": "Fill in our quick form with your postcode, service, and availability. We respond within 2 hours." },
+      { "title": "We Confirm & Schedule", "body": "We confirm your booking, agree on a price with zero hidden fees, and schedule a visit that suits you." },
+      { "title": "Sit Back & Enjoy", "body": "Our vetted team arrives fully equipped. You relax while we transform your garden. Pay only when satisfied." }
+    ]
+  },
+  "why": {
+    "label": "Why AD Gardeners",
+    "title": "The Slough Standard for Garden Excellence",
+    "subtitle": "We don't just cut grass. We deliver an experience you'll want to share with your neighbours.",
+    "cards": [
+      { "icon": "🛡️", "title": "Fully Insured & Vetted", "body": "Every gardener is background-checked and covered by £5M public liability insurance. Your property is always protected." },
+      { "icon": "💷", "title": "Transparent Pricing", "body": "You see the price before we start. No surprise charges, no hidden extras. What we quote is exactly what you pay." },
+      { "icon": "📅", "title": "Available 7 Days a Week", "body": "We work weekends and bank holidays. Flexible scheduling means we fit around your life, not the other way around." },
+      { "icon": "🔧", "title": "Fully Equipped Teams", "body": "We arrive with all professional-grade tools and equipment. Just unlock the gate — we handle everything else." },
+      { "icon": "🌱", "title": "Eco-Friendly Approach", "body": "We use environmentally responsible products and dispose of all green waste sustainably. Good for your garden, good for the planet." },
+      { "icon": "⭐", "title": "Satisfaction Guarantee", "body": "Not happy with any part of our work? We'll come back and make it right at no extra charge. Your satisfaction is non-negotiable." }
+    ]
+  },
+  "gallery": {
+    "label": "Our Work",
+    "title": "Gardens We've Transformed",
+    "subtitle": "Every garden tells a story. Here are some of our favourite chapters from across Slough.",
+    "photos": [
+      { "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1000&q=80", "tag": "Full Transformation" },
+      { "src": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600&q=80", "tag": "Lawn Care" },
+      { "src": "https://images.unsplash.com/photo-1534710961216-75c88202f43e?w=600&q=80", "tag": "Garden Clearance" },
+      { "src": "https://images.unsplash.com/photo-1599598425947-5202edd56bdb?w=600&q=80", "tag": "Hedge Trimming" },
+      { "src": "https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?w=600&q=80", "tag": "Tree Work" }
+    ]
+  },
+  "reviews": {
+    "label": "Customer Reviews",
+    "title": "Don't Just Take Our Word For It",
+    "subtitle": "Real reviews from real customers across Slough and the SL postcodes.",
+    "items": [
+      { "name": "Sarah K.", "loc": "Slough, SL1", "stars": 5, "text": "AD Gardeners completely transformed my overgrown back garden in one day. The team was professional, friendly, and the result was absolutely stunning. Will be booking regular maintenance now!" },
+      { "name": "Mohammed R.", "loc": "Slough, SL2", "stars": 5, "text": "Unbelievable value. They quoted me fairly, arrived on time, and did a brilliant job on the hedges and lawn. The garden looks like something from a magazine. Highly recommend!" },
+      { "name": "Jane P.", "loc": "Windsor, SL4", "stars": 5, "text": "We've used AD Gardeners for 6 months now for weekly maintenance. Consistent, reliable, and always leave the garden looking perfect. Couldn't ask for more." },
+      { "name": "David H.", "loc": "Maidenhead, SL6", "stars": 5, "text": "The pressure washing service was outstanding — our patio looks brand new after years of neglect. Quick, thorough, and reasonably priced. Booking tree pruning next!" },
+      { "name": "Anita T.", "loc": "Slough, SL3", "stars": 5, "text": "Really impressed with the landscaping work. The team listened to exactly what I wanted and delivered beyond my expectations. My neighbours keep asking who did it!" },
+      { "name": "Peter L.", "loc": "Gerrards Cross, SL9", "stars": 4, "text": "Very happy with the garden clearance. What was a jungle is now a proper usable space. The guys worked hard all day and removed everything. Great value." }
+    ]
+  },
+  "areas": {
+    "label": "Coverage",
+    "title": "We Cover All Slough Postcodes",
+    "subtitle": "Based in Slough, we cover all SL postcodes and surrounding areas including Windsor, Maidenhead, and Gerrards Cross.",
+    "postcodes": ["SL1", "SL2", "SL3", "SL4", "SL5", "SL6", "SL7", "SL8", "SL9"],
+    "mapImage": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=700&q=80",
+    "mapTitle": "Slough & Surrounds",
+    "mapNote": "All SL Postcodes Covered"
+  },
+  "faq": {
+    "label": "FAQ",
+    "title": "Questions We Get Asked",
+    "subtitle": "Everything you need to know before booking your first visit.",
+    "items": [
+      { "q": "How quickly can you come out?", "a": "We aim to have a gardener with you within 48 hours of booking. For urgent clearance jobs we often have same-day availability — just call us directly." },
+      { "q": "Do I need to be home during the visit?", "a": "Not at all! As long as we have access to the garden, you're free to be out. Many customers are at work when we visit. We'll send you a photo report once complete." },
+      { "q": "Are your gardeners insured?", "a": "Yes, every AD Gardener is covered by £5M public liability insurance and has been fully background-checked. Your garden and property are always protected." },
+      { "q": "What happens if it rains on my booking day?", "a": "Light rain doesn't stop us — most services continue in all conditions. If weather makes it unsafe or would produce poor results, we'll contact you to reschedule at no extra charge." },
+      { "q": "Do you bring your own tools and equipment?", "a": "Absolutely. Our teams arrive fully equipped with professional-grade mowers, trimmers, hedgers, and all other tools. You provide nothing — just access to the garden." },
+      { "q": "How do I pay?", "a": "We accept bank transfer, card payment, and cash. Payment is only taken after the job is complete and you are satisfied with the results. We never ask for payment upfront." }
+    ]
+  },
+  "cta": {
+    "title": "Ready for a Garden You're Proud Of?",
+    "text": "Join 500+ satisfied customers across Slough. Get your free quote today — no obligation."
+  },
+  "footer": {
+    "about": "Slough's trusted professional gardening service. Transforming outdoor spaces across all SL postcodes since 2016.",
+    "serviceLinks": ["Lawn Mowing", "Garden Clearance", "Hedge Trimming", "Landscaping", "Tree Pruning", "Pressure Washing"],
+    "copyright": "© 2026 AD Gardeners Slough. All rights reserved."
+  }
+}

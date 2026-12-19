@@ -1,18 +1,11 @@
 import './TrustBar.css';
-
-const items = [
-  { icon: '✅', label: 'Fully Insured' },
-  { icon: '🔍', label: 'Background Checked' },
-  { icon: '📅', label: '7 Days a Week' },
-  { icon: '💷', label: 'Transparent Pricing' },
-  { icon: '🏆', label: 'Satisfaction Guaranteed' },
-];
+import content from '../content';
 
 export default function TrustBar() {
   return (
     <div className="trust-bar">
-      {items.map(item => (
-        <div className="trust-item" key={item.label}>
+      {content.trustBar.map((item, i) => (
+        <div className="trust-item" key={i}>
           <span>{item.icon}</span>
           <span>{item.label}</span>
         </div>

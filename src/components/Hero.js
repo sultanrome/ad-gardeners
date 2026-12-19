@@ -1,22 +1,15 @@
-import { useState } from 'react';
+import { Fragment, useState } from 'react';
 import './Hero.css';
-
-const services = [
-  'Lawn Mowing & Maintenance',
-  'Garden Clearance',
-  'Hedge & Shrub Trimming',
-  'Landscaping & Design',
-  'Tree Pruning & Trimming',
-  'Planting & Flowerbeds',
-  'Pressure Washing',
-  'Green Waste Removal',
-  'Lawn Aeration & Scarification',
-];
+import content, { telHref } from '../content';
 
 export default function Hero({ onQuoteSuccess }) {
   const [form, setForm] = useState({ name: '', postcode: '', service: '', phone: '' });
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
+
+  const { hero, business, services } = content;
+  const serviceNames = services.items.map((s) => s.name);
+  const failMessage = `Something went wrong. Please call us directly on ${business.phone}.`;
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -38,10 +31,10 @@ export default function Hero({ onQuoteSuccess }) {
         onQuoteSuccess();
         setForm({ name: '', postcode: '', service: '', phone: '' });
       } else {
-        setError('Something went wrong. Please call us directly on 07417 486966.');
+        setError(failMessage);
       }
     } catch {
-      setError('Something went wrong. Please call us directly on 07417 486966.');
+      setError(failMessage);
     } finally {
       setLoading(false);
     }
@@ -52,41 +45,33 @@ export default function Hero({ onQuoteSuccess }) {
       <div className="hero-content">
         {/* LEFT */}
         <div className="hero-left">
-          <div className="hero-badge">✦ Slough's Most Trusted Gardeners</div>
+          <div className="hero-badge">{hero.badge}</div>
           <h1 className="hero-title">
-            Transform Your Garden into a{' '}
-            <em>Living Masterpiece</em>
+            {hero.titleStart}{' '}
+            <em>{hero.titleHighlight}</em>
           </h1>
-          <p className="hero-desc">
-            Professional, vetted, and fully insured gardeners serving all SL postcodes.
-            From weekly maintenance to complete garden transformations — we bring your outdoor vision to life.
-          </p>
+          <p className="hero-desc">{hero.description}</p>
           <div className="hero-stats">
-            <div className="hero-stat">
-              <div className="hero-stat-num">500+</div>
-              <div className="hero-stat-label">Happy Clients</div>
-            </div>
-            <div className="hero-stat-divider" />
-            <div className="hero-stat">
-              <div className="hero-stat-num">4.9★</div>
-              <div className="hero-stat-label">Average Rating</div>
-            </div>
-            <div className="hero-stat-divider" />
-            <div className="hero-stat">
-              <div className="hero-stat-num">8yrs</div>
-              <div className="hero-stat-label">Experience</div>
-            </div>
+            {hero.stats.map((s, i) => (
+              <Fragment key={i}>
+                {i > 0 && <div className="hero-stat-divider" />}
+                <div className="hero-stat">
+                  <div className="hero-stat-num">{s.num}</div>
+                  <div className="hero-stat-label">{s.label}</div>
+                </div>
+              </Fragment>
+            ))}
           </div>
           <div className="hero-btns">
-            <a href="#quote" className="btn-primary">📋 Get Free Quote</a>
-            <a href="tel:07417486966" className="btn-outline">📞 07417 486966</a>
+            <a href="#quote" className="btn-primary">{hero.quoteButton}</a>
+            <a href={telHref(business.phone)} className="btn-outline">📞 {business.phone}</a>
           </div>
         </div>
 
         {/* QUOTE CARD */}
         <div className="quote-card" id="quote">
-          <h3>Get Your Free Quote</h3>
-          <p>Response within 2 hours — no obligation</p>
+          <h3>{hero.formTitle}</h3>
+          <p>{hero.formSubtitle}</p>
           <form onSubmit={handleSubmit}>
             <div className="form-group">
               <label>Your Name</label>
@@ -112,7 +97,7 @@ export default function Hero({ onQuoteSuccess }) {
                 onChange={e => setForm(f => ({ ...f, service: e.target.value }))}
               >
                 <option value="">Select a service...</option>
-                {services.map(s => <option key={s}>{s}</option>)}
+                {serviceNames.map((s, i) => <option key={i}>{s}</option>)}
               </select>
             </div>
             <div className="form-group">
@@ -128,7 +113,7 @@ export default function Hero({ onQuoteSuccess }) {
               {loading ? 'Sending…' : 'Get My Free Quote →'}
             </button>
           </form>
-          <p className="quote-guarantee">🔒 No spam. No obligation. 100% free.</p>
+          <p className="quote-guarantee">{hero.formNote}</p>
         </div>
       </div>
     </section>

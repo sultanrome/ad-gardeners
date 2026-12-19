@@ -68,3 +68,8 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+## Website editor (/admin)
+
+Non-developers can edit the site's text, prices, reviews and photos at `/admin` (login required).
+Setup and usage guide: [ADMIN_SETUP.md](ADMIN_SETUP.md). Tests: `npm run test:admin`.
